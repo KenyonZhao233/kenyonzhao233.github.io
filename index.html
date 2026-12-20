@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaiyang Zhao · 赵铠阳</title>
+  <meta name="description" content="Kaiyang Zhao (赵铠阳), Ph.D., Tsinghua University. Research in network measurement, observability and network management automation. Publications and patents.">
+  <meta name="author" content="Kaiyang Zhao">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/network.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 16 16"><path d="M3.5 12.5 12 4M4.5 4H12v7.5"/></symbol>
+    <symbol id="up" viewBox="0 0 16 16"><path d="M8 14V2M3 7l5-5 5 5"/></symbol>
+  </svg>
+  <a class="skip" href="#content"><span class="en">Skip to content</span><span class="zh">跳到正文</span></a>
+
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="#about">
+        <img src="assets/network.svg" alt="" width="32" height="32">
+        <span>Kaiyang Zhao</span>
+      </a>
+      <nav aria-label="Sections · 目录">
+        <a href="#about" aria-current="location"><span class="en">About</span><span class="zh">关于我</span></a>
+        <a href="#news"><span class="en">News</span><span class="zh">动态</span></a>
+        <a href="#publications"><span class="en">Publications</span><span class="zh">论文</span></a>
+        <a href="#patents"><span class="en">Patents</span><span class="zh">专利</span></a>
+      </nav>
+      <div class="language" role="group" aria-label="Language · 语言" hidden>
+        <button type="button" lang="en" data-language="en" aria-pressed="true">EN</button>
+        <button type="button" lang="zh-CN" data-language="zh-CN" aria-pressed="false">中文</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="content">
+    <section id="about" aria-labelledby="name">
+      <div class="intro">
+        <div class="biography">
+          <h1 id="name"><span lang="en">Kaiyang Zhao</span> <span lang="zh-CN">赵铠阳</span></h1>
+          <p class="en">I study how to make large-scale networks more reliable and easier to operate. I received my Ph.D. in Computer Science and Technology from <strong>Tsinghua University</strong>, advised by Jianping Wu and co-advised by Xia Yin and Han Zhang.</p>
+          <p class="zh">我研究如何提升大规模网络的可靠性、简化网络运维。我在<strong>清华大学</strong>获得计算机科学与技术博士学位，师从吴建平教授，由尹霞教授和张晗老师联合指导。</p>
+          <div class="profiles">
+            <a href="https://dblp.org/pid/260/8424-4.html">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 3 9 4v14l-9-4zM12 7l9-4v14l-9 4"/></svg>DBLP
+            </a>
+            <a href="https://orcid.org/0000-0003-0077-6848">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 10v6m0-9v.25M11.5 8v8h1.8a4 4 0 1 0 0-8z"/></svg>ORCID
+            </a>
+          </div>
+        </div>
+        <img class="topology" src="assets/topology.svg" width="460" height="273" alt="">
+      </div>
+
+      <div class="topics">
+        <div class="topic">
+          <svg class="topic-icon" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 14h5L10 4l5.5 18 4-12 2 4H25"/></svg>
+          <div>
+            <h2><span class="en">Network Measurement and Observability</span><span class="zh">网络测量与可观测性</span></h2>
+            <p class="en">I use active probing and in-band telemetry to diagnose problems in SRv6 networks. With <span class="work">SRmesh (<a href="#srmesh">ICNP ’25</a>, <a href="#srmesh-ton">ToN ’26</a>)</span>, we locate latency bottlenecks across multiple paths and probe network slices in parallel. <span class="work">Glint (<a href="#glint">TIFS ’26</a>)</span> pinpoints subtle failures, while <span class="work">BackupScope (<a href="#backupscope">INFOCOM ’27</a>)</span> measures backup-path latency before traffic switches over.</p>
+            <p class="zh">我结合主动探测与带内遥测，诊断 SRv6 网络中的性能问题。<span class="work">SRmesh（<a href="#srmesh">ICNP ’25</a>、<a href="#srmesh-ton">ToN ’26</a>）</span>定位多路径环境下的时延瓶颈，支持跨切片并行探测。<span class="work">Glint（<a href="#glint">TIFS ’26</a>）</span>定位网络中的灰色故障，<span class="work">BackupScope（<a href="#backupscope">INFOCOM ’27</a>）</span>则在流量切换前测量备用路径的时延。</p>
+          </div>
+        </div>
+        <div class="topic">
+          <svg class="topic-icon" viewBox="0 0 26 26" aria-hidden="true"><rect x="9" y="2" width="8" height="6" rx="1.3"/><path d="M13 8v5M5 17v-4h16v4"/><rect x="1.5" y="17" width="7" height="6" rx="1.3"/><rect x="17.5" y="17" width="7" height="6" rx="1.3"/></svg>
+          <div>
+            <h2><span class="en">Network Management Automation</span><span class="zh">网络管理自动化</span></h2>
+            <p class="en">I build tools to automate network configuration in enterprise clouds. Our platform <span class="work">Kuiper (<a href="#kuiper">NSDI ’27</a>)</span> uses large language models to translate application requirements into vendor-specific commands and checks their behavior at runtime.</p>
+            <p class="zh">我研究企业云网络中的多厂商设备配置与管理。我们开发的 <span class="work">Kuiper（<a href="#kuiper">NSDI ’27</a>）</span>平台利用大语言模型，将应用的网络需求转换为不同厂商设备的配置命令，并在运行时校验命令的实际行为。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" aria-labelledby="news-title">
+      <h2 class="heading" id="news-title"><span class="en">News</span><span class="zh">最新消息</span></h2>
+      <ul class="updates">
+        <li>
+          <time datetime="2026-12"><span class="en">Dec 2026</span><span class="zh">2026 年 12 月</span></time>
+          <span class="en"><a href="#backupscope">BackupScope</a> and <a href="#crte">CRTE</a> were accepted to <strong>IEEE INFOCOM 2027</strong>.</span>
+          <span class="zh"><a href="#backupscope">BackupScope</a> 和 <a href="#crte">CRTE</a> 两篇论文获 <strong>IEEE INFOCOM 2027</strong> 录用。</span>
+        </li>
+        <li>
+          <time datetime="2026-08"><span class="en">Aug 2026</span><span class="zh">2026 年 8 月</span></time>
+          <span class="en"><a href="#kuiper">Kuiper</a> was accepted to <strong>USENIX NSDI 2027</strong> in the Operational Systems track.</span>
+          <span class="zh"><a href="#kuiper">Kuiper</a> 获 <strong>USENIX NSDI 2027</strong> 的 Operational Systems 方向录用。</span>
+        </li>
+        <li>
+          <time datetime="2026-05"><span class="en">May 2026</span><span class="zh">2026 年 5 月</span></time>
+          <span class="en"><a href="#srmesh-ton">SRmesh</a> was accepted by <strong>IEEE ToN</strong> and <a href="#siteguard">SiteGuard</a> was accepted to <strong>ACM SIGCOMM 2026</strong>.</span>
+          <span class="zh"><a href="#srmesh-ton">SRmesh</a> 的扩展工作获 <strong>IEEE ToN</strong> 录用，<a href="#siteguard">SiteGuard</a> 获 <strong>ACM SIGCOMM 2026</strong> 录用。</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="publications" aria-labelledby="papers-title">
+      <h2 class="heading" id="papers-title"><span class="en">Publications</span><span class="zh">学术论文</span></h2>
+      <div class="timeline">
+        <section class="year" aria-labelledby="year-2027">
+          <h3 id="year-2027">2027</h3>
+          <div class="entries">
+            <article class="paper" id="kuiper">
+              <div class="pub-meta">
+                <abbr title="USENIX Symposium on Networked Systems Design and Implementation" lang="en">NSDI ’27</abbr>
+                <span class="en">First author</span><span class="zh">第一作者</span>
+                <span class="accepted"><span class="en">Accepted</span><span class="zh">已录用</span></span>
+              </div>
+              <h4 lang="en"><a href="https://www.usenix.org/conference/nsdi27/presentation/zhao">Kuiper: Enterprise Cloud Plug-and-Play Network Management Platform&nbsp;<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a></h4>
+              <p class="authors" lang="en"><strong>Kaiyang Zhao</strong>, Han Zhang, Tianpeng Zhang, Yantu Tong, Zeji Xiao, Xuefeng Liu, Xia Yin, Jianping Wu</p>
+            </article>
+            <article class="paper" id="backupscope">
+              <div class="pub-meta">
+                <abbr title="IEEE International Conference on Computer Communications" lang="en">INFOCOM ’27</abbr>
+                <span class="en">First author</span><span class="zh">第一作者</span>
+                <span class="accepted"><span class="en">Accepted</span><span class="zh">已录用</span></span>
+              </div>
+              <h4 lang="en">BackupScope: Scalable Backup-Path Latency Measurement in SRv6 Networks</h4>
+              <p class="authors" lang="en"><strong>Kaiyang Zhao</strong>, Han Zhang, Jianping Wu</p>
+            </article>
+            <article class="paper" id="crte">
+              <div class="pub-meta">
+                <abbr title="IEEE International Conference on Computer Communications" lang="en">INFOCOM ’27</abbr>
+                <span class="en">Co-author</span><span class="zh">合作作者</span>
+                <span class="accepted"><span class="en">Accepted</span><span class="zh">已录用</span></span>
+              </div>
+              <h4 lang="en">CRTE: Phase-Aware Traffic Engineering for Cross-Region LLM Training</h4>
+              <p class="authors" lang="en">Yantu Tong, Han Zhang, Yangchenyan Gao, Yao Tong, Kexin Peng, <strong>Kaiyang Zhao</strong>, Youjian Zhao</p>
+            </article>
+          </div>
+        </section>
+        <section class="year" aria-labelledby="year-2026">
+          <h3 id="year-2026">2026</h3>
+          <div class="entries">
+            <article class="paper" id="srmesh-ton">
+              <div class="pub-meta">
+                <abbr title="IEEE Transactions on Networking" lang="en">ToN ’26</abbr>
+                <span class="en">First author</span><span class="zh">第一作者</span>
+              </div>
+              <h4 lang="en"><a href="https://doi.org/10.1109/TON.2026.3695506">Efficient Slice-Parallel Distributed Probing in SRv6 Networks&nbsp;<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a></h4>
+              <p class="authors" lang="en"><strong>Kaiyang Zhao</strong>, Han Zhang, Yao Tong, Yahui Li, Xingang Shi, Zhiliang Wang, Xia Yin, Jianping Wu</p>
+            </article>
+            <article class="paper" id="glint">
+              <div class="pub-meta">
+                <abbr title="IEEE Transactions on Information Forensics and Security" lang="en">TIFS ’26</abbr>
+                <span class="en">First author</span><span class="zh">第一作者</span>
+              </div>
+              <h4 lang="en"><a href="https://doi.org/10.1109/TIFS.2025.3649962">Glint: Localization of Gray Violations in Untrusted and Unreliable SRv6 Networks&nbsp;<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a></h4>
+              <p class="authors" lang="en"><strong>Kaiyang Zhao</strong>, Han Zhang, Yahui Li, Xingang Shi, Zhiliang Wang, Xia Yin, Jiankun Hu, Jianping Wu</p>
+            </article>
+            <article class="paper" id="siteguard">
+              <div class="pub-meta">
+                <abbr title="ACM SIGCOMM Conference" lang="en">SIGCOMM ’26</abbr>
+                <span class="en">Co-author</span><span class="zh">合作作者</span>
+              </div>
+              <h4 lang="en"><a href="https://doi.org/10.1145/3789240.3829107">Towards High-Performance Intrusion Detection with Robustness Guarantees on Programmable Switches at ISP Scale&nbsp;<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a></h4>
+              <p class="authors" lang="en">Han Zhang, Xuefeng Liu, Linqiang Qian, Guyue (Grace) Liu, Tianyu Zhang, <strong>Kaiyang Zhao</strong>, Yantu Tong, Zeji Xiao, Dongbiao He, Yahui Li, Ke Ruan, Jilong Wang, Yongqing Zhu, Xia Yin</p>
+            </article>
+            <article class="paper" id="vbgp">
+              <div class="pub-meta">
+                <abbr title="IEEE Transactions on Networking" lang="en">ToN ’26</abbr>
+                <span class="en">Co-author</span><span class="zh">合作作者</span>
+              </div>
+              <h4 lang="en"><a href="https://doi.org/10.1109/TON.2025.3624219">VBGP: Flexible Multipath Selection for the Inter-Domain Routing Evolution&nbsp;<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a></h4>
+              <p class="authors" lang="en">Zitong Jin, Xingang Shi, Zhaozhen Wang, <strong>Kaiyang Zhao</strong>, Zhiliang Wang, Xia Yin</p>
+            </article>
+          </div>
+        </section>
+        <section class="year" aria-labelledby="year-2025">
+          <h3 id="year-2025">2025</h3>
+          <div class="entries">
+            <article class="paper" id="srmesh">
+              <div class="pub-meta">
+                <abbr title="IEEE International Conference on Network Protocols" lang="en">ICNP ’25</abbr>
+                <span class="en">First author</span><span class="zh">第一作者</span>
+              </div>
+              <h4 lang="en"><a href="https://doi.org/10.1109/ICNP65844.2025.11192455">SRmesh: Deterministic and Efficient Diagnosis of Latency Bottleneck Links in SRv6 Networks&nbsp;<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a></h4>
+              <p class="authors" lang="en"><strong>Kaiyang Zhao</strong>, Han Zhang, Yao Tong, Yahui Li, Xingang Shi, Zhiliang Wang, Xia Yin, Jianping Wu</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="patents" aria-labelledby="patents-title">
+      <h2 class="heading" id="patents-title"><span class="en">Patents</span><span class="zh">专利</span></h2>
+      <p class="status-note">
+        <span class="en">Chinese patents and applications · Status checked on 20 Dec 2026 via Google Patents.</span>
+        <span class="zh">中国发明专利及申请 · 根据 Google Patents 公开记录核对，更新于 2026 年 12 月 20 日。</span>
+      </p>
+      <ul class="patent-list">
+        <li class="patent granted">
+          <div class="status"><span class="en">Granted</span><span class="zh">已授权</span></div>
+          <div>
+            <h3><span class="en">Scheduling traffic for cross-domain model training</span><span class="zh">面向模型跨域训练的流量调度方法及模型跨域训练系统</span></h3>
+            <p class="authors"><span class="en">Han Zhang, Yantu Tong, <strong>Kaiyang Zhao</strong>, Yangchenyan Gao, Yao Tong, Kexin Peng</span><span class="zh">张晗、童彦图、<strong>赵铠阳</strong>、高杨宸严、佟瑶、彭可心</span></p>
+            <div class="record">
+              <a href="https://patents.google.com/patent/CN122093328B/zh">CN122093328B<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <span><span class="en">Application</span><span class="zh">申请号</span> CN202610048318.X</span>
+              <span><span class="en">Grant date</span><span class="zh">授权公告</span> <time datetime="2026-12-08">2026-12-08</time></span>
+            </div>
+          </div>
+        </li>
+        <li class="patent granted">
+          <div class="status"><span class="en">Granted</span><span class="zh">已授权</span></div>
+          <div>
+            <h3><span class="en">Detecting network routing anomalies</span><span class="zh">网络路由的异常检测方法、系统、设备及介质</span></h3>
+            <p class="authors"><span class="en">Han Zhang, <strong>Kaiyang Zhao</strong>, Xia Yin, Jianping Wu</span><span class="zh">张晗、<strong>赵铠阳</strong>、尹霞、吴建平</span></p>
+            <div class="record">
+              <a href="https://patents.google.com/patent/CN121940176B/zh">CN121940176B<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <span><span class="en">Application</span><span class="zh">申请号</span> CN202610035826.4</span>
+              <span><span class="en">Grant date</span><span class="zh">授权公告</span> <time datetime="2026-11-17">2026-11-17</time></span>
+            </div>
+          </div>
+        </li>
+        <li class="patent granted">
+          <div class="status"><span class="en">Granted</span><span class="zh">已授权</span></div>
+          <div>
+            <h3><span class="en">Verifying paths in cross-domain segment routing</span><span class="zh">面向跨域分段路由的验证方法、装置及系统</span></h3>
+            <p class="authors"><span class="en">Han Zhang, <strong>Kaiyang Zhao</strong>, Xia Yin, Jianping Wu</span><span class="zh">张晗、<strong>赵铠阳</strong>、尹霞、吴建平</span></p>
+            <div class="record">
+              <a href="https://patents.google.com/patent/CN121750540B/zh">CN121750540B<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <span><span class="en">Application</span><span class="zh">申请号</span> CN202511996348.5</span>
+              <span><span class="en">Grant date</span><span class="zh">授权公告</span> <time datetime="2026-09-29">2026-09-29</time></span>
+            </div>
+          </div>
+        </li>
+        <li class="patent granted">
+          <div class="status"><span class="en">Granted</span><span class="zh">已授权</span></div>
+          <div>
+            <h3><span class="en">Detecting gray failures in networks</span><span class="zh">网络灰色故障的检测方法、设备、介质及交换机系统</span></h3>
+            <p class="authors"><span class="en">Han Zhang, <strong>Kaiyang Zhao</strong>, Xia Yin, Jianping Wu</span><span class="zh">张晗、<strong>赵铠阳</strong>、尹霞、吴建平</span></p>
+            <div class="record">
+              <a href="https://patents.google.com/patent/CN121619260B/zh">CN121619260B<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <span><span class="en">Application</span><span class="zh">申请号</span> CN202511753932.8</span>
+              <span><span class="en">Grant date</span><span class="zh">授权公告</span> <time datetime="2026-09-15">2026-09-15</time></span>
+            </div>
+          </div>
+        </li>
+        <li class="patent pending">
+          <div class="status"><span class="en">Pending</span><span class="zh">审查中</span></div>
+          <div>
+            <h3><span class="en">Validating configuration information for network devices</span><span class="zh">网络设备的配置信息校验方法、装置、设备及存储介质</span></h3>
+            <p class="authors"><span class="en">Xia Yin, Han Zhang, <strong>Kaiyang Zhao</strong>, Jianping Wu</span><span class="zh">尹霞、张晗、<strong>赵铠阳</strong>、吴建平</span></p>
+            <div class="record">
+              <a href="https://patents.google.com/patent/CN122437769A/zh">CN122437769A<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <span><span class="en">Application</span><span class="zh">申请号</span> CN202610659042.9</span>
+              <span><span class="en">Examination request effective</span><span class="zh">实审请求生效</span> <time datetime="2026-08-07">2026-08-07</time></span>
+            </div>
+          </div>
+        </li>
+        <li class="patent pending">
+          <div class="status"><span class="en">Pending</span><span class="zh">审查中</span></div>
+          <div>
+            <h3><span class="en">Detecting anomalous links in segment routing networks</span><span class="zh">分段路由网络异常链路探测方法及系统</span></h3>
+            <p class="authors"><span class="en">Han Zhang, <strong>Kaiyang Zhao</strong>, Xia Yin, Jianping Wu</span><span class="zh">张晗、<strong>赵铠阳</strong>、尹霞、吴建平</span></p>
+            <div class="record">
+              <a href="https://patents.google.com/patent/CN121309408A/zh">CN121309408A<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <span><span class="en">Application</span><span class="zh">申请号</span> CN202511350349.2</span>
+              <span><span class="en">Examination request effective</span><span class="zh">实审请求生效</span> <time datetime="2026-01-27">2026-01-27</time></span>
+            </div>
+          </div>
+        </li>
+        <li class="patent pending">
+          <div class="status"><span class="en">Pending</span><span class="zh">审查中</span></div>
+          <div>
+            <h3><span class="en">Diagnosing service-level objective violations</span><span class="zh">服务等级目标违规诊断方法、装置、设备及介质</span></h3>
+            <p class="authors"><span class="en">Han Zhang, <strong>Kaiyang Zhao</strong>, Xingang Shi, Xia Yin, Jianping Wu</span><span class="zh">张晗、<strong>赵铠阳</strong>、施新刚、尹霞、吴建平</span></p>
+            <div class="record">
+              <a href="https://patents.google.com/patent/CN120281684A/zh">CN120281684A<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <span><span class="en">Application</span><span class="zh">申请号</span> CN202510624919.6</span>
+              <span><span class="en">Examination request effective</span><span class="zh">实审请求生效</span> <time datetime="2025-07-25">2025-07-25</time></span>
+            </div>
+          </div>
+        </li>
+        <li class="patent pending">
+          <div class="status"><span class="en">Pending</span><span class="zh">审查中</span></div>
+          <div>
+            <h3><span class="en">Path management for autonomous system clusters</span><span class="zh">一种路径管理方法和装置及AS集群</span></h3>
+            <p class="authors"><span class="en">Xingang Shi, Zitong Jin, Zhaozhen Wang, <strong>Kaiyang Zhao</strong>, Xia Yin, Zhiliang Wang, Jianping Wu, Mingqing Huang</span><span class="zh">施新刚、金子童、王兆臻、<strong>赵铠阳</strong>、尹霞、王之梁、吴建平、黄明庆</span></p>
+            <div class="record">
+              <a href="https://patents.google.com/patent/CN117176637A/zh">CN117176637A<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <span><span class="en">Application</span><span class="zh">申请号</span> CN202311199712.6</span>
+              <span><span class="en">Examination request effective</span><span class="zh">实审请求生效</span> <time datetime="2023-12-22">2023-12-22</time></span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 Kaiyang Zhao</span>
+    <a href="#about"><span class="en">Back to top</span><span class="zh">回到顶部</span> <svg aria-hidden="true"><use href="#up"/></svg></a>
+  </footer>
+</body>
+</html>
