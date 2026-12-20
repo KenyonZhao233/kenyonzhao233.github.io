@@ -7,8 +7,8 @@
   <meta name="description" content="Kaiyang Zhao (赵铠阳), Ph.D., Tsinghua University. Research in network measurement, observability and network management automation. Publications and patents.">
   <meta name="author" content="Kaiyang Zhao">
   <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="assets/network.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/initial.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=2">
   <script src="site.js" defer></script>
 </head>
 <body>
@@ -20,10 +20,6 @@
 
   <header class="masthead">
     <div class="wrap bar">
-      <a class="brand" href="#about">
-        <img src="assets/network.svg" alt="" width="32" height="32">
-        <span>Kaiyang Zhao</span>
-      </a>
       <nav aria-label="Sections · 目录">
         <a href="#about" aria-current="location"><span class="en">About</span><span class="zh">关于我</span></a>
         <a href="#news"><span class="en">News</span><span class="zh">动态</span></a>
@@ -39,39 +35,30 @@
 
   <main class="wrap" id="content">
     <section id="about" aria-labelledby="name">
-      <div class="intro">
-        <div class="biography">
+      <div class="biography">
+        <div class="identity">
           <h1 id="name"><span lang="en">Kaiyang Zhao</span> <span lang="zh-CN">赵铠阳</span></h1>
-          <p class="en">I study how to make large-scale networks more reliable and easier to operate. I received my Ph.D. in Computer Science and Technology from <strong>Tsinghua University</strong>, advised by Jianping Wu and co-advised by Xia Yin and Han Zhang.</p>
-          <p class="zh">我研究如何提升大规模网络的可靠性、简化网络运维。我在<strong>清华大学</strong>获得计算机科学与技术博士学位，师从吴建平教授，由尹霞教授和张晗老师联合指导。</p>
           <div class="profiles">
-            <a href="https://dblp.org/pid/260/8424-4.html">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 3 9 4v14l-9-4zM12 7l9-4v14l-9 4"/></svg>DBLP
-            </a>
-            <a href="https://orcid.org/0000-0003-0077-6848">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 10v6m0-9v.25M11.5 8v8h1.8a4 4 0 1 0 0-8z"/></svg>ORCID
-            </a>
+            <a href="https://dblp.org/pid/260/8424-4.html">DBLP<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://orcid.org/0000-0003-0077-6848">ORCID<svg class="external" aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
         </div>
-        <img class="topology" src="assets/topology.svg" width="460" height="273" alt="">
+        <p class="en">I received my Ph.D. in Computer Science and Technology from <strong>Tsinghua University</strong>. I study how to detect network failures and automate network operations at scale.</p>
+        <p class="zh">我在<strong>清华大学</strong>获得计算机科学与技术博士学位，主要研究大规模网络中的故障诊断与运维自动化。</p>
+        <p class="en">I have <strong>eight published or accepted papers</strong> in leading conferences and journals, including <em>SIGCOMM</em>, <em>NSDI</em>, <em>INFOCOM</em>, <em>ICNP</em>, <em>IEEE ToN</em>, and <em>IEEE TIFS</em>. I am <strong>first author on five</strong>.</p>
+        <p class="zh">已在 <em>SIGCOMM</em>、<em>NSDI</em>、<em>INFOCOM</em>、<em>ICNP</em>、<em>IEEE ToN</em> 和 <em>IEEE TIFS</em> 等国际会议和期刊发表或获录用论文 <strong>8 篇</strong>，其中<strong>第一作者论文 5 篇</strong>。</p>
       </div>
 
       <div class="topics">
         <div class="topic">
-          <svg class="topic-icon" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 14h5L10 4l5.5 18 4-12 2 4H25"/></svg>
-          <div>
-            <h2><span class="en">Network Measurement and Observability</span><span class="zh">网络测量与可观测性</span></h2>
-            <p class="en">I use active probing and in-band telemetry to diagnose problems in SRv6 networks. With <span class="work">SRmesh (<a href="#srmesh">ICNP ’25</a>, <a href="#srmesh-ton">ToN ’26</a>)</span>, we locate latency bottlenecks across multiple paths and probe network slices in parallel. <span class="work">Glint (<a href="#glint">TIFS ’26</a>)</span> pinpoints subtle failures, while <span class="work">BackupScope (<a href="#backupscope">INFOCOM ’27</a>)</span> measures backup-path latency before traffic switches over.</p>
-            <p class="zh">我结合主动探测与带内遥测，诊断 SRv6 网络中的性能问题。<span class="work">SRmesh（<a href="#srmesh">ICNP ’25</a>、<a href="#srmesh-ton">ToN ’26</a>）</span>定位多路径环境下的时延瓶颈，支持跨切片并行探测。<span class="work">Glint（<a href="#glint">TIFS ’26</a>）</span>定位网络中的灰色故障，<span class="work">BackupScope（<a href="#backupscope">INFOCOM ’27</a>）</span>则在流量切换前测量备用路径的时延。</p>
-          </div>
+          <h2><span class="en">Network Measurement and Observability</span><span class="zh">网络测量与可观测性</span></h2>
+          <p class="en">In SRv6 networks, <span class="work">SRmesh (<a href="#srmesh">ICNP ’25</a>, <a href="#srmesh-ton">ToN ’26</a>)</span> locates latency bottlenecks and probes network slices in parallel. <span class="work">Glint (<a href="#glint">TIFS ’26</a>)</span> pinpoints gray failures, and <span class="work">BackupScope (<a href="#backupscope">INFOCOM ’27</a>)</span> measures backup-path latency before failover.</p>
+          <p class="zh">在 SRv6 网络中，<span class="work">SRmesh（<a href="#srmesh">ICNP ’25</a>、<a href="#srmesh-ton">ToN ’26</a>）</span>定位时延瓶颈，支持跨切片并行探测。<span class="work">Glint（<a href="#glint">TIFS ’26</a>）</span>定位灰色故障，<span class="work">BackupScope（<a href="#backupscope">INFOCOM ’27</a>）</span>在流量切换前测量备用路径的时延。</p>
         </div>
         <div class="topic">
-          <svg class="topic-icon" viewBox="0 0 26 26" aria-hidden="true"><rect x="9" y="2" width="8" height="6" rx="1.3"/><path d="M13 8v5M5 17v-4h16v4"/><rect x="1.5" y="17" width="7" height="6" rx="1.3"/><rect x="17.5" y="17" width="7" height="6" rx="1.3"/></svg>
-          <div>
-            <h2><span class="en">Network Management Automation</span><span class="zh">网络管理自动化</span></h2>
-            <p class="en">I build tools to automate network configuration in enterprise clouds. Our platform <span class="work">Kuiper (<a href="#kuiper">NSDI ’27</a>)</span> uses large language models to translate application requirements into vendor-specific commands and checks their behavior at runtime.</p>
-            <p class="zh">我研究企业云网络中的多厂商设备配置与管理。我们开发的 <span class="work">Kuiper（<a href="#kuiper">NSDI ’27</a>）</span>平台利用大语言模型，将应用的网络需求转换为不同厂商设备的配置命令，并在运行时校验命令的实际行为。</p>
-          </div>
+          <h2><span class="en">Network Management Automation</span><span class="zh">网络管理自动化</span></h2>
+          <p class="en"><span class="work">Kuiper (<a href="#kuiper">NSDI ’27</a>)</span> uses large language models to translate application requirements into vendor-specific network configurations. It then checks their behavior at runtime.</p>
+          <p class="zh"><span class="work">Kuiper（<a href="#kuiper">NSDI ’27</a>）</span>利用大语言模型，将企业云应用的网络需求转换为不同厂商的设备配置，并在运行时验证配置是否符合预期。</p>
         </div>
       </div>
     </section>
